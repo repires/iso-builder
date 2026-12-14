@@ -44,7 +44,7 @@ stream a custom bootable ISO to local storage.
 | Goal | Owner | Tracking | Status |
 |------|-------|----------|--------|
 | Browser channel compatibility validation across all catalog editions | iso-builder | #126 | 🟡 Active |
-| Native desktop writer versioned distribution release (Linux, macOS, Windows) | iso-builder | native/ | 🟢 In Progress |
+| Native desktop writer versioned distribution release (Linux, macOS, Windows) | iso-builder | tuna-os/media-writer | 🟢 Shipped — signing pending |
 | Code signing & macOS notarization integration for native desktop releases | iso-builder | native/package/ | ⚪ Planned |
 | Multi-boot USB drive bundle format contract and restore/recovery verification | iso-builder | docs/ | ⚪ Planned |
 
